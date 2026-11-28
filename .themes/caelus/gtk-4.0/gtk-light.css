@@ -1,0 +1,71 @@
+/* Caelus GTK4 — light variant */
+@define-color window_bg_color #d9cdb5;
+@define-color window_fg_color #1e1f1e;
+@define-color view_bg_color #d9cdb5;
+@define-color view_fg_color #272a28;
+@define-color headerbar_bg_color #d9cdb5;
+@define-color headerbar_fg_color #1e1f1e;
+@define-color card_bg_color #e3d6c9;
+@define-color card_fg_color #1e1f1e;
+@define-color popover_bg_color #d9cdb5;
+@define-color popover_fg_color #1e1f1e;
+@define-color dialog_bg_color #d9cdb5;
+@define-color dialog_fg_color #1e1f1e;
+@define-color sidebar_bg_color #b6b69a;
+@define-color sidebar_fg_color #1e1f1e;
+@define-color accent_bg_color #ef934d;
+@define-color accent_fg_color #0f0f0f;
+@define-color accent_color #ef934d;
+@define-color borders #9a9c8b;
+@define-color insensitive_fg_color #6c756f;
+@define-color shade_color rgba(15, 15, 15, 0.08);
+
+* {
+  -gtk-icon-style: symbolic;
+  outline-color: alpha(@accent_color, 0.45);
+  outline-width: 2px;
+  outline-offset: -2px;
+  border-radius: 0;
+  transition: none;
+}
+window, .background { background-color: @window_bg_color; color: @window_fg_color; }
+textview, textview text, entry, spinbutton, list, row, .view, iconview {
+  background-color: @view_bg_color;
+  color: @view_fg_color;
+}
+headerbar, .titlebar, toolbar {
+  background-color: @headerbar_bg_color;
+  color: @headerbar_fg_color;
+  border-color: @borders;
+  box-shadow: none;
+}
+button, menubutton > button, splitbutton > button {
+  background-image: none;
+  background-color: #e3d6c9;
+  color: #1e1f1e;
+  border: 1px solid @borders;
+  border-radius: 0;
+  box-shadow: none;
+}
+button:hover, menubutton > button:hover { background-color: #f4decd; }
+button:active, button:checked, togglebutton:checked {
+  background-color: #ef934d;
+  color: #0f0f0f;
+}
+button:disabled { color: @insensitive_fg_color; }
+entry, spinbutton, dropdown, combobox, searchentry, .spinbutton {
+  border: 1px solid @borders;
+  border-radius: 0;
+  box-shadow: none;
+}
+selection { background-color: #ef934d; color: #0f0f0f; }
+*:selected { background-color: #ef934d; color: #0f0f0f; }
+popover, menu, .popover, dialog, .dialog-vbox { background-color: @popover_bg_color; color: @popover_fg_color; }
+popover contents, popover > contents { border: 1px solid @borders; }
+.sidebar, placessidebar, .navigation-sidebar { background-color: @sidebar_bg_color; color: @sidebar_fg_color; }
+separator { background-color: @borders; min-width: 1px; min-height: 1px; }
+scrollbar slider { background-color: #9a9c8b; border-radius: 0; }
+scrollbar slider:hover { background-color: #6c756f; }
+progressbar trough, scale trough { background-color: #b6b69a; }
+progressbar progress, scale highlight, scale fill { background-color: #ef934d; }
+tooltip { background-color: #1e1f1e; color: #f4decd; border: 1px solid #585f5b; }
