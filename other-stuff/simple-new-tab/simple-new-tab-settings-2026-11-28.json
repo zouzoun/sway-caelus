@@ -1,0 +1,145 @@
+{
+	"tweaks": {
+		"capitalizedTitle": true,
+		"bulletPoints": false,
+		"boldHeadings": true,
+		"hideQuote": true,
+		"hideWeather": true,
+		"hideTabCount": true
+	},
+	"font": "Pragmasevka",
+	"fontSize": 100,
+	"colors": {
+		"background": "oklch(0 0 0)",
+		"unfocused": "oklch(0.248 0.006 271.2)",
+		"accent": "oklch(0.935 0.02 62.9)",
+		"body": "oklch(0.866 0.02 62.9)"
+	},
+	"clock": {
+		"hidden": false,
+		"longMonth": true,
+		"showDay": true,
+		"hour12": false,
+		"showTimezone": true,
+		"hideSeconds": false,
+		"locale": "en-US"
+	},
+	"linkColumns": [
+		{
+			"id": "vymxvey1",
+			"sections": [
+				{
+					"id": "v7nrsoup",
+					"title": "Most used",
+					"children": [
+						{
+							"id": "2ljqlkq9",
+							"name": "YouTube",
+							"url": "https://youtube.com"
+						},
+						{
+							"id": "h733zw47",
+							"name": "YouTube Music",
+							"url": "https://music.youtube.com/"
+						},
+						{
+							"id": "i8zeqy83",
+							"name": "kSuite",
+							"url": "https://ksuite.infomaniak.com/"
+						},
+						{
+							"id": "5xib2ukx",
+							"name": "Cinny",
+							"url": "https://app.cinny.in/"
+						},
+						{
+							"id": "88jijkiv",
+							"name": "Discord",
+							"url": "https://discord.com/channels/@me"
+						},
+						{
+							"id": "m65a4st2",
+							"name": "Ecoledirecte",
+							"url": "https://www.ecoledirecte.com/"
+						},
+						{
+							"id": "6qblxhmh",
+							"name": "Pearltrees",
+							"url": "https://www.pearltrees.com/najjarditbawab.zayd.teil"
+						},
+						{
+							"id": "ef9uk9ck",
+							"name": "Wikipedia",
+							"url": "https://fr.wikipedia.org/"
+						},
+						{
+							"id": "jsy73mbq",
+							"name": "Ente Auth",
+							"url": "https://auth.ente.com/auth"
+						}
+					]
+				},
+				{
+					"id": "53e2khrh",
+					"title": "Jarvis",
+					"children": [
+						{
+							"id": "i0y7n8gt",
+							"name": "Euria",
+							"url": "https://ksuite.infomaniak.com/euria"
+						},
+						{
+							"id": "fux9xq8m",
+							"name": "Duck.ai",
+							"url": "https://duck.ai/"
+						},
+						{
+							"id": "rtlbaogz",
+							"name": "Perplexity",
+							"url": "https://www.perplexity.ai/"
+						},
+						{
+							"id": "96gth0uf",
+							"name": "Qwen",
+							"url": "https://chat.qwen.ai/"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "82wssu54",
+			"sections": [
+				{
+					"id": "1utsmk4g",
+					"title": "",
+					"children": []
+				}
+			]
+		}
+	],
+	"quoteTags": [
+		"Future",
+		"Technology",
+		"Science",
+		"Change",
+		"Philosophy",
+		"History",
+		"Truth",
+		"Education",
+		"Humorous",
+		"Life"
+	],
+	"notes": "regarder brocode\ninstaller vscode",
+	"notesTitle": "Notes / To-Do",
+	"weatherLocation": {
+		"mode": "precise",
+		"place": null
+	},
+	"units": {
+		"temperature": "fahrenheit",
+		"speed": "mph"
+	},
+	"weatherLayout": "compact",
+	"discordId": ""
+}
